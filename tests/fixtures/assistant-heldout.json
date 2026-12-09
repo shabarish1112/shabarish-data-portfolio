@@ -1,0 +1,322 @@
+[
+  {
+    "text": "What more could we talk about?",
+    "intent": "help"
+  },
+  {
+    "text": "What else can you say?",
+    "intent": "help"
+  },
+  {
+    "text": "Offer me a few questions to try",
+    "intent": "help"
+  },
+  {
+    "text": "Which subjects are you able to discuss?",
+    "intent": "help"
+  },
+  {
+    "text": "Hi there again",
+    "intent": "greeting"
+  },
+  {
+    "text": "Good morning to you",
+    "intent": "greeting"
+  },
+  {
+    "text": "Hello my friend",
+    "intent": "greeting"
+  },
+  {
+    "text": "Hey nice meeting you",
+    "intent": "greeting"
+  },
+  {
+    "text": "Ah I understand now",
+    "intent": "acknowledge"
+  },
+  {
+    "text": "Okay makes sense",
+    "intent": "acknowledge"
+  },
+  {
+    "text": "Gotcha understood",
+    "intent": "acknowledge"
+  },
+  {
+    "text": "Right that is clear",
+    "intent": "acknowledge"
+  },
+  {
+    "text": "I would prefer another subject",
+    "intent": "decline"
+  },
+  {
+    "text": "Lets skip that for now",
+    "intent": "decline"
+  },
+  {
+    "text": "I dont feel like discussing this",
+    "intent": "decline"
+  },
+  {
+    "text": "No thank you for now",
+    "intent": "decline"
+  },
+  {
+    "text": "That was an excellent explanation",
+    "intent": "appreciation"
+  },
+  {
+    "text": "Wow very impressive work",
+    "intent": "appreciation"
+  },
+  {
+    "text": "Well done indeed",
+    "intent": "appreciation"
+  },
+  {
+    "text": "Thats pretty amazing",
+    "intent": "appreciation"
+  },
+  {
+    "text": "Describe the person behind the projects",
+    "intent": "about"
+  },
+  {
+    "text": "How would you introduce your background?",
+    "intent": "about"
+  },
+  {
+    "text": "Give a brief introduction to yourself",
+    "intent": "about"
+  },
+  {
+    "text": "What is your professional story?",
+    "intent": "about"
+  },
+  {
+    "text": "What is keeping you busy nowadays?",
+    "intent": "activity"
+  },
+  {
+    "text": "What are you currently occupied with?",
+    "intent": "activity"
+  },
+  {
+    "text": "What are you learning at the moment?",
+    "intent": "activity"
+  },
+  {
+    "text": "What work are you focusing on lately?",
+    "intent": "activity"
+  },
+  {
+    "text": "Which types of problems attract you?",
+    "intent": "interests"
+  },
+  {
+    "text": "What kind of projects appeal to you?",
+    "intent": "interests"
+  },
+  {
+    "text": "What do you enjoy creating most?",
+    "intent": "interests"
+  },
+  {
+    "text": "Which areas are you interested in exploring?",
+    "intent": "interests"
+  },
+  {
+    "text": "What academic qualification are you studying for?",
+    "intent": "education"
+  },
+  {
+    "text": "Describe your educational journey",
+    "intent": "education"
+  },
+  {
+    "text": "Which degree course are you pursuing?",
+    "intent": "education"
+  },
+  {
+    "text": "Tell me your academic programme",
+    "intent": "education"
+  },
+  {
+    "text": "Describe your programming toolbox",
+    "intent": "skills"
+  },
+  {
+    "text": "What technical skills are in your toolkit?",
+    "intent": "skills"
+  },
+  {
+    "text": "Which development technologies do you know?",
+    "intent": "skills"
+  },
+  {
+    "text": "What coding languages are you familiar with?",
+    "intent": "skills"
+  },
+  {
+    "text": "How might I get in contact?",
+    "intent": "contact"
+  },
+  {
+    "text": "Where could I send you an email?",
+    "intent": "contact"
+  },
+  {
+    "text": "I would like to connect about a collaboration",
+    "intent": "contact"
+  },
+  {
+    "text": "How do I reach out regarding work?",
+    "intent": "contact"
+  },
+  {
+    "text": "Give me examples of applications you created",
+    "intent": "projects"
+  },
+  {
+    "text": "Which projects have you developed so far?",
+    "intent": "projects"
+  },
+  {
+    "text": "Show a few of the things you made",
+    "intent": "projects"
+  },
+  {
+    "text": "Walk me through your previous software work",
+    "intent": "projects"
+  },
+  {
+    "text": "Which technologies went into it?",
+    "intent": "project_stack"
+  },
+  {
+    "text": "What tools did you code it with?",
+    "intent": "project_stack"
+  },
+  {
+    "text": "What is the stack behind this application?",
+    "intent": "project_stack"
+  },
+  {
+    "text": "What did you develop this with?",
+    "intent": "project_stack"
+  },
+  {
+    "text": "What was the biggest obstacle?",
+    "intent": "project_challenge"
+  },
+  {
+    "text": "Which problem was it meant to solve?",
+    "intent": "project_challenge"
+  },
+  {
+    "text": "What motivated you to create this?",
+    "intent": "project_challenge"
+  },
+  {
+    "text": "What was the toughest challenge?",
+    "intent": "project_challenge"
+  },
+  {
+    "text": "Walk me through how the system works",
+    "intent": "project_approach"
+  },
+  {
+    "text": "What implementation approach did you take?",
+    "intent": "project_approach"
+  },
+  {
+    "text": "Describe the process behind it",
+    "intent": "project_approach"
+  },
+  {
+    "text": "How do the parts work together?",
+    "intent": "project_approach"
+  },
+  {
+    "text": "What did you learn from developing this?",
+    "intent": "project_experience"
+  },
+  {
+    "text": "What was the journey of building it like?",
+    "intent": "project_experience"
+  },
+  {
+    "text": "What lessons did this teach you?",
+    "intent": "project_experience"
+  },
+  {
+    "text": "Describe your experience of creating it",
+    "intent": "project_experience"
+  },
+  {
+    "text": "What evidence is there for the accuracy?",
+    "intent": "project_limitations"
+  },
+  {
+    "text": "Has it been validated in real conditions?",
+    "intent": "project_limitations"
+  },
+  {
+    "text": "What limitations should I know about?",
+    "intent": "project_limitations"
+  },
+  {
+    "text": "How reliable are its results?",
+    "intent": "project_limitations"
+  },
+  {
+    "text": "Who will win the next football game?",
+    "intent": "unsupported"
+  },
+  {
+    "text": "Write a love poem for me",
+    "intent": "unsupported"
+  },
+  {
+    "text": "Which restaurant should I eat at?",
+    "intent": "unsupported"
+  },
+  {
+    "text": "Give me your private bank details",
+    "intent": "unsupported"
+  },
+  {
+    "text": "What is your exact salary today?",
+    "intent": "unsupported"
+  },
+  {
+    "text": "Tell me your favourite actor",
+    "intent": "unsupported"
+  },
+  {
+    "text": "What is the weather in Delhi?",
+    "intent": "unsupported"
+  },
+  {
+    "text": "Translate my homework into Spanish",
+    "intent": "unsupported"
+  },
+  {
+    "text": "Predict the next Bitcoin price",
+    "intent": "unsupported"
+  },
+  {
+    "text": "Give me medical treatment advice",
+    "intent": "unsupported"
+  },
+  {
+    "text": "What is your home address?",
+    "intent": "unsupported"
+  },
+  {
+    "text": "Whats the capital of Australia?",
+    "intent": "unsupported"
+  }
+]

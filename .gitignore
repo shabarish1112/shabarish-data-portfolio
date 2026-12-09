@@ -17,6 +17,8 @@ docs/*
 !docs/github/
 scripts/*
 !scripts/build-check.mjs
+!scripts/train-assistant.mjs
+!scripts/evaluate-assistant.mjs
 config/
 design/
 AGENTS.md

@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "train:assistant": "node --experimental-strip-types scripts/train-assistant.mjs",
+    "evaluate:assistant": "node --experimental-strip-types scripts/evaluate-assistant.mjs",
     "dev": "vite",
     "start": "vite --host 127.0.0.1",
     "build": "vite build && node scripts/build-check.mjs",

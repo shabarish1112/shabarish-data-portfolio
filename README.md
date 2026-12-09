@@ -12,6 +12,8 @@ A personal portfolio presenting Shabarish’s software, data analysis and optimi
 - PATH, FooDeeS, SignalOpt and Lumen project descriptions with research limitations.
 - Original illustrated crowd with continuous opposite-direction travel and offscreen pausing.
 - Local first-person assistant with project follow-up context; no paid API or remote AI service.
+- Ask Me handles multi-part questions, cautious typo/alias matching, project comparisons and topic changes. Ambiguous references request clarification; unpublished facts remain unavailable. See [assistant foundation](docs/github/ASK_ME.md).
+- A locally trained 18-intent classifier handles additional phrasing without sending chats to an API. Training, evaluation results and limitations: [local ML report](docs/github/ASK_ME_ML.md).
 - Email copying and validated email-draft creation; the site does not send email itself.
 
 ## Run locally
