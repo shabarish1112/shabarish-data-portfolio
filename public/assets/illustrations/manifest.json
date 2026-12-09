@@ -1,0 +1,138 @@
+[
+  {
+    "id": "central-character",
+    "src": "/assets/illustrations/central-character.webp",
+    "width": 388,
+    "height": 1100,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "woman-braid",
+    "src": "/assets/illustrations/woman-braid.webp",
+    "width": 677,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "man-denim",
+    "src": "/assets/illustrations/man-denim.webp",
+    "width": 693,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "woman-bob",
+    "src": "/assets/illustrations/woman-bob.webp",
+    "width": 668,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "elder-woman",
+    "src": "/assets/illustrations/elder-woman.webp",
+    "width": 687,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "man-beard",
+    "src": "/assets/illustrations/man-beard.webp",
+    "width": 682,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "woman-earrings",
+    "src": "/assets/illustrations/woman-earrings.webp",
+    "width": 675,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "man-cap",
+    "src": "/assets/illustrations/man-cap.webp",
+    "width": 696,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "woman-ponytail",
+    "src": "/assets/illustrations/woman-ponytail.webp",
+    "width": 658,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "man-hoodie",
+    "src": "/assets/illustrations/man-hoodie.webp",
+    "width": 681,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "woman-profile",
+    "src": "/assets/illustrations/woman-profile.webp",
+    "width": 658,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "woman-silver",
+    "src": "/assets/illustrations/woman-silver.webp",
+    "width": 677,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "man-longhair",
+    "src": "/assets/illustrations/man-longhair.webp",
+    "width": 658,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "woman-curly",
+    "src": "/assets/illustrations/woman-curly.webp",
+    "width": 697,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "elder-glasses",
+    "src": "/assets/illustrations/elder-glasses.webp",
+    "width": 681,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "woman-scarf",
+    "src": "/assets/illustrations/woman-scarf.webp",
+    "width": 660,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  },
+  {
+    "id": "man-wave",
+    "src": "/assets/illustrations/man-wave.webp",
+    "width": 658,
+    "height": 720,
+    "source": "Original built-in image_gen artwork",
+    "alpha": true
+  }
+]

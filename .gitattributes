@@ -1,0 +1,4 @@
+* text=auto
+# The protected contact fixture hashes its original CRLF bytes.
+src/contact.ts text eol=crlf
+public/assets/fonts/OFL.txt -whitespace
